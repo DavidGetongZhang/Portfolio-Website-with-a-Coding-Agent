@@ -88,9 +88,27 @@ nav a:not(.nav-contact):hover,
   border-radius: 2px;
 }
 
-.nav-contact span {
+.nav-contact span,
+.nav-resume span {
   margin-left: 8px;
   color: var(--accent);
+}
+
+.nav-resume {
+  padding: 9px 14px;
+  border: 1px solid var(--blue);
+  border-radius: 2px;
+  background: var(--blue);
+  color: #fff;
+}
+
+.nav-resume:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.nav-resume span {
+  color: #fff;
 }
 
 .intro {
@@ -384,12 +402,13 @@ h1 span {
   }
 
   nav {
-    gap: 18px;
-    font-size: 12px;
+    gap: 10px;
+    font-size: 11px;
   }
 
-  .nav-contact {
-    padding: 7px 9px;
+  .nav-contact,
+  .nav-resume {
+    padding: 7px 8px;
   }
 
   .intro {
@@ -459,15 +478,17 @@ h1 span {
   }
 
   nav {
-    gap: 12px;
-    font-size: 11px;
+    gap: 6px;
+    font-size: 10px;
   }
 
-  .nav-contact {
-    padding: 6px 7px;
+  .nav-contact,
+  .nav-resume {
+    padding: 6px;
   }
 
-  .nav-contact span {
+  .nav-contact span,
+  .nav-resume span {
     margin-left: 3px;
   }
 

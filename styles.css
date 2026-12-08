@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --paper: #f7f6f1;
-  --ink: #202a35;
-  --muted: #647078;
-  --line: #dedfd8;
-  --accent: #d66b45;
-  --green: #587d6b;
+  --paper: #eaf3fb;
+  --ink: #1c344d;
+  --muted: #536b82;
+  --line: #c9d9e8;
+  --accent: #c43d4b;
+  --blue: #245f96;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", "Segoe UI", sans-serif;
   --mono: "DM Mono", monospace;
@@ -130,8 +130,8 @@ nav a:not(.nav-contact):hover,
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--green);
-  box-shadow: 0 0 0 4px rgb(88 125 107 / 12%);
+  background: var(--blue);
+  box-shadow: 0 0 0 4px rgb(36 95 150 / 12%);
 }
 
 h1,
@@ -150,7 +150,7 @@ h1 {
 }
 
 h1 span {
-  color: var(--green);
+  color: var(--blue);
 }
 
 .intro-lede {
@@ -180,7 +180,7 @@ h1 span {
   min-height: 285px;
   padding: 30px;
   overflow: hidden;
-  background: #e9eee8;
+  background: #fff;
 }
 
 .profile-card::after {
@@ -189,7 +189,7 @@ h1 span {
   bottom: -96px;
   width: 230px;
   height: 230px;
-  border: 1px solid rgb(88 125 107 / 17%);
+  border: 1px solid rgb(36 95 150 / 17%);
   border-radius: 50%;
   content: "";
 }
@@ -200,9 +200,9 @@ h1 span {
   height: 62px;
   margin-bottom: 37px;
   place-items: center;
-  border: 1px solid rgb(88 125 107 / 35%);
+  border: 1px solid rgb(36 95 150 / 35%);
   border-radius: 50%;
-  color: var(--green);
+  color: var(--blue);
   font-family: var(--serif);
   font-size: 21px;
 }
@@ -234,7 +234,7 @@ h1 span {
 
 .card-location span {
   margin-right: 5px;
-  color: var(--green);
+  color: var(--blue);
 }
 
 .intro-index {
@@ -288,13 +288,13 @@ h1 span {
 
 .detail-copy p a {
   color: var(--ink);
-  text-decoration-color: #b7c3bb;
+  text-decoration-color: #9ab6d0;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
 .detail-copy p a:hover {
-  color: var(--green);
+  color: var(--blue);
 }
 
 .interest-tags {
@@ -308,6 +308,7 @@ h1 span {
   padding: 5px 11px;
   border: 1px solid var(--line);
   border-radius: 20px;
+  background: #fff;
   color: var(--muted);
   font-size: 11px;
 }

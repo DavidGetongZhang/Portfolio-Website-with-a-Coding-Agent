@@ -24,7 +24,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -56,7 +56,7 @@ main,
 .wordmark {
   color: var(--ink);
   font-family: var(--serif);
-  font-size: 25px;
+  font-size: 28px;
   font-weight: 600;
   letter-spacing: -1px;
   text-decoration: none;
@@ -70,7 +70,7 @@ nav {
   display: flex;
   align-items: center;
   gap: 38px;
-  font-size: 13px;
+  font-size: 16px;
 }
 
 nav a {
@@ -132,7 +132,7 @@ nav a:not(.nav-contact):hover,
 .intro-index,
 .page-end {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 1.4px;
 }
 
@@ -175,7 +175,7 @@ h1 span {
   max-width: 490px;
   margin-bottom: 28px;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -184,7 +184,7 @@ h1 span {
   gap: 14px;
   align-items: center;
   color: var(--ink);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
   text-decoration: none;
 }
@@ -222,7 +222,7 @@ h1 span {
   border-radius: 50%;
   color: var(--blue);
   font-family: var(--serif);
-  font-size: 21px;
+  font-size: 23px;
 }
 
 .card-kicker {
@@ -233,7 +233,7 @@ h1 span {
 .card-quote {
   margin-bottom: 22px;
   font-family: var(--serif);
-  font-size: 23px;
+  font-size: 25px;
   line-height: 1.4;
 }
 
@@ -247,7 +247,7 @@ h1 span {
 .card-location {
   margin: 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .card-location span {
@@ -300,7 +300,7 @@ h1 span {
   max-width: 625px;
   margin-bottom: 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 18px;
   line-height: 1.9;
 }
 
@@ -328,7 +328,7 @@ h1 span {
   border-radius: 20px;
   background: #fff;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .contact {
@@ -363,12 +363,12 @@ h1 span {
 
 .contact-links a > span:first-child {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 16px;
 }
 
 .contact-links strong {
   overflow-wrap: anywhere;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 500;
 }
 
@@ -387,7 +387,53 @@ h1 span {
   padding: 18px 5.5% 26px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
+}
+
+.gallery {
+  padding: 72px 5.5% 80px;
+}
+
+.gallery-intro {
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+}
+
+.gallery-section {
+  padding: 52px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.gallery-section h2 {
+  margin-bottom: 15px;
+  font-family: var(--serif);
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.gallery-section p {
+  max-width: 760px;
+  color: var(--muted);
+}
+
+.gallery-section .football-motto {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.photo-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 @media (max-width: 700px) {
@@ -399,11 +445,15 @@ h1 span {
 
   .site-header {
     min-height: 72px;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding-block: 14px;
   }
 
   nav {
-    gap: 10px;
-    font-size: 11px;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 15px;
   }
 
   .nav-contact,
@@ -424,7 +474,7 @@ h1 span {
   }
 
   .intro-lede {
-    font-size: 15px;
+    font-size: 18px;
   }
 
   .profile-card {
@@ -452,7 +502,7 @@ h1 span {
   }
 
   .section-label {
-    font-size: 9px;
+    font-size: 13px;
   }
 
   .contact {
@@ -468,6 +518,19 @@ h1 span {
   .page-end {
     padding-inline: 0;
   }
+
+  .gallery {
+    padding: 52px 0;
+  }
+
+  .gallery-section {
+    padding: 38px 0;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
 }
 
 @media (max-width: 380px) {
@@ -478,8 +541,7 @@ h1 span {
   }
 
   nav {
-    gap: 6px;
-    font-size: 10px;
+    gap: 8px 12px;
   }
 
   .nav-contact,
@@ -495,6 +557,10 @@ h1 span {
   .contact-links a {
     grid-template-columns: 55px minmax(0, 1fr) auto;
     gap: 7px;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
   }
 }
 

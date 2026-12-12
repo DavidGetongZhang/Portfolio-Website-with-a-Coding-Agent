@@ -6,7 +6,8 @@
     <meta name="description" content="Football and aviation photos by Getong (David) Zhang.">
     <title>Gallery | Getong (David) Zhang</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=gallery-2">
+    <script src="gallery.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -30,30 +31,39 @@
         <h2 id="football-title">Football</h2>
         <p>I’ve been a football fan for 10 years, and I’m also an amateur football player in my spare time. The photos below were taken at the games I watched. Most of them are at Shanghai Stadium, the home of Shanghai Shenhua FC.</p>
         <p class="football-motto">Once a blue, forever blue!</p>
-        <div class="photo-grid">
-          <img src="football/微信图片_20261209133501_125_36.jpg" alt="Football match photograph 1" loading="lazy">
-          <img src="football/微信图片_20261209133503_126_36.jpg" alt="Football match photograph 2" loading="lazy">
-          <img src="football/微信图片_20261209133505_127_36.jpg" alt="Football match photograph 3" loading="lazy">
-          <img src="football/微信图片_20261209133508_128_36.jpg" alt="Football match photograph 4" loading="lazy">
-          <img src="football/微信图片_20261211184249_129_36.jpg" alt="Football match photograph 5" loading="lazy">
-          <img src="football/微信图片_20261211231555_140_36.jpg" alt="Football match photograph 6" loading="lazy">
+        <p class="gallery-hint">Scroll to see more photos; select one to enlarge it.</p>
+        <div class="photo-grid" role="region" aria-label="Football photos">
+          <a href="football/微信图片_20261209133501_125_36.jpg"><img src="football/微信图片_20261209133501_125_36.jpg" alt="Football match photograph 1" loading="lazy"></a>
+          <a href="football/微信图片_20261209133503_126_36.jpg"><img src="football/微信图片_20261209133503_126_36.jpg" alt="Football match photograph 2" loading="lazy"></a>
+          <a href="football/微信图片_20261209133505_127_36.jpg"><img src="football/微信图片_20261209133505_127_36.jpg" alt="Football match photograph 3" loading="lazy"></a>
+          <a href="football/微信图片_20261209133508_128_36.jpg"><img src="football/微信图片_20261209133508_128_36.jpg" alt="Football match photograph 4" loading="lazy"></a>
+          <a href="football/微信图片_20261211184249_129_36.jpg"><img src="football/微信图片_20261211184249_129_36.jpg" alt="Football match photograph 5" loading="lazy"></a>
+          <a href="football/微信图片_20261211231555_140_36.jpg"><img src="football/微信图片_20261211231555_140_36.jpg" alt="Football match photograph 6" loading="lazy"></a>
         </div>
       </section>
 
       <section class="gallery-section" aria-labelledby="planes-title">
         <h2 id="planes-title">Planes</h2>
         <p>I’m also an aviation lover, and I take photos of planes when I am taking a flight.</p>
-        <div class="photo-grid">
-          <img src="plane%20photos/微信图片_20261208160253_118_36.jpg" alt="Plane photograph 1" loading="lazy">
-          <img src="plane%20photos/微信图片_20261208160255_119_36.jpg" alt="Plane photograph 2" loading="lazy">
-          <img src="plane%20photos/微信图片_20261208160257_120_36.jpg" alt="Plane photograph 3" loading="lazy">
-          <img src="plane%20photos/微信图片_20261208160259_121_36.jpg" alt="Plane photograph 4" loading="lazy">
-          <img src="plane%20photos/微信图片_20261211230614_135_36.jpg" alt="Plane photograph 5" loading="lazy">
-          <img src="plane%20photos/微信图片_20261211230616_136_36.jpg" alt="Plane photograph 6" loading="lazy">
-          <img src="plane%20photos/微信图片_20261211230713_139_36.jpg" alt="Plane photograph 7" loading="lazy">
+        <p>Want to see more plane photos? Visit: <a href="https://www.flightaware.com/photos/user/davidzhang20031120" target="_blank" rel="noopener noreferrer">FlightAware</a>.</p>
+        <p class="gallery-hint">Scroll to see more photos; select one to enlarge it.</p>
+        <div class="photo-grid" role="region" aria-label="Plane photos">
+          <a href="plane%20photos/微信图片_20261208160253_118_36.jpg"><img src="plane%20photos/微信图片_20261208160253_118_36.jpg" alt="Plane photograph 1" loading="lazy"></a>
+          <a href="plane%20photos/微信图片_20261208160255_119_36.jpg"><img src="plane%20photos/微信图片_20261208160255_119_36.jpg" alt="Plane photograph 2" loading="lazy"></a>
+          <a href="plane%20photos/微信图片_20261208160257_120_36.jpg"><img src="plane%20photos/微信图片_20261208160257_120_36.jpg" alt="Plane photograph 3" loading="lazy"></a>
+          <a href="plane%20photos/微信图片_20261208160259_121_36.jpg"><img src="plane%20photos/微信图片_20261208160259_121_36.jpg" alt="Plane photograph 4" loading="lazy"></a>
+          <a href="plane%20photos/微信图片_20261211230614_135_36.jpg"><img src="plane%20photos/微信图片_20261211230614_135_36.jpg" alt="Plane photograph 5" loading="lazy"></a>
+          <a href="plane%20photos/微信图片_20261211230616_136_36.jpg"><img src="plane%20photos/微信图片_20261211230616_136_36.jpg" alt="Plane photograph 6" loading="lazy"></a>
+          <a href="plane%20photos/微信图片_20261211230713_139_36.jpg"><img src="plane%20photos/微信图片_20261211230713_139_36.jpg" alt="Plane photograph 7" loading="lazy"></a>
         </div>
       </section>
     </main>
+    <dialog class="photo-dialog" aria-label="Enlarged photograph">
+      <form method="dialog">
+        <button type="submit" aria-label="Close enlarged photograph">Close ×</button>
+      </form>
+      <img alt="">
+    </dialog>
     <div class="page-end"><span>GETONG “DAVID” ZHANG</span><span>UIUC · 2026</span></div>
   </body>
 </html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="STAT 207 MBA admissions analysis.">
+    <title>STAT 207 | Getong (David) Zhang</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=projects">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="David Zhang, home">GZ<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="index.html#about">About</a><a href="index.html#interests">Interests</a><a href="gallery.html">Gallery</a><a class="nav-contact" href="index.html#contact">Get in touch <span aria-hidden="true">↗</span></a><a class="nav-resume" href="resume%20Getong%20(David)%20Zhang.pdf">Resume <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <main class="background-page">
+      <div class="project-content">
+        <a class="project-back" href="projects.html">← All projects</a>
+        <p class="eyebrow">ON CAMPUS · STAT 207</p>
+        <h1>Understanding <span>MBA Admissions</span></h1>
+        <p>For our Fall 2025 final project, Licca Lu, Litzy Melchor, and I studied how academic and demographic factors relate to GMAT scores and admission outcomes in a Wharton MBA applicant dataset.</p>
+        <h2>Approach</h2>
+        <p>After dropping missing values, the team worked with 692 complete records and used a 70/30 train-test split. We fitted linear regression to predict GMAT scores and logistic regression to examine admission versus waitlist outcomes. I completed the logistic regression analytical tasks.</p>
+        <h2>What we found</h2>
+        <ul>
+          <li>The GMAT regression explained 30.1% of training-set variance and had a test RMSE of about 34.50 points. GPA was positively associated with GMAT score after controlling for the other model variables.</li>
+          <li>The admission model had an AUC of about 0.642, indicating limited discrimination. At the reported 0.8 threshold, the classifier had 86.13% accuracy but only 14.29% specificity when evaluated on all 692 records.</li>
+        </ul>
+        <h2>Limitations</h2>
+        <p>The data is imbalanced, and important context such as essays, interviews, and recommendations is absent. Accuracy alone hides the high false-positive rate; this model should not be used to predict an individual’s admissions decision.</p>
+        <h2>Project materials</h2>
+        <p><a href="school%20projects/STAT%20207/presentation%20David%20Zhang%2C%20Licca%20Lu%2C%20Litzy%20Melchor.pdf">View the full presentation (PDF) ↗</a></p>
+        <p>Data source: <a href="https://www.kaggle.com/datasets/taweilo/mba-admission-dataset">MBA Admission Dataset on Kaggle ↗</a></p>
+      </div>
+    </main>
+    <div class="page-end"><span>GETONG “DAVID” ZHANG</span><span>UIUC · 2026</span></div>
+  </body>
+</html>

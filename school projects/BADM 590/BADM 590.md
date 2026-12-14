@@ -30,3 +30,5 @@ The stakeholders are the company's managers and human resources team. For them, 
 
 ## More Information
 Course Information: https://courses.illinois.edu/schedule/2026/fall/BADM/590
+
+Repository and Materials: https://github.com/DavidGetongZhang/Portfolio-Website-with-a-Coding-Agent/tree/main/school%20projects/BADM%20590

@@ -528,30 +528,6 @@ h1 span {
   padding-left: 24px;
 }
 
-.project-visual {
-  margin: 30px 0 42px;
-}
-
-.project-visual img {
-  display: block;
-  width: 100%;
-  max-height: 520px;
-  border: 1px solid var(--line);
-  background: #fff;
-  object-fit: contain;
-}
-
-.project-visual figcaption {
-  margin-top: 10px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.project-visual figcaption a {
-  color: var(--blue);
-}
-
 .project-content .project-back {
   display: inline-block;
   margin-bottom: 30px;

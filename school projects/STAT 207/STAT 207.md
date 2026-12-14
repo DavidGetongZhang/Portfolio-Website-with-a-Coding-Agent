@@ -27,3 +27,5 @@ The data is imbalanced: there are far more admitted observations than waitlisted
 Course Information: https://courses.illinois.edu/schedule/2025/fall/STAT/207
 
 Data Source: https://www.kaggle.com/datasets/taweilo/mba-admission-dataset
+
+Repository and Materials: https://github.com/DavidGetongZhang/Portfolio-Website-with-a-Coding-Agent/tree/main/school%20projects/STAT%20207

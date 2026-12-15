@@ -20,15 +20,19 @@
         <p>For our Fall 2025 final project, Licca Lu, Litzy Melchor, and I studied how academic and demographic factors relate to GMAT scores and admission outcomes in a Wharton MBA applicant dataset.</p>
         <h2>My Role</h2>
         <p>I built the <strong>logistic model for predicting the probability of admission</strong>.</p>
+        <h2>The question</h2>
+        <p>Our team wanted to understand whether the available applicant characteristics could explain differences in GMAT scores and distinguish admitted applicants from those waitlisted. The intended audience was prospective applicants, but our evaluation also asked whether the model was reliable enough to guide a decision.</p>
         <h2>Approach</h2>
-        <p>After dropping missing values, the team worked with 692 complete records and used a 70/30 train-test split. We fitted linear regression to predict GMAT scores and logistic regression to examine admission versus waitlist outcomes.</p>
+        <p>After dropping missing values, the team worked with 692 complete records and used a 70/30 train-test split, with 484 records in training. The linear regression used GPA, work experience, gender, and major to predict GMAT score. The logistic regression modeled admitted versus waitlisted status using major, GPA, GMAT score, and race.</p>
         <h2>What we found</h2>
         <ul>
           <li>The GMAT regression explained 30.1% of training-set variance and had a test RMSE of about 34.50 points. GPA was positively associated with GMAT score after controlling for the other model variables.</li>
-          <li>The admission model had an AUC of about 0.642, indicating limited discrimination. At the reported 0.8 threshold, the classifier had 86.13% accuracy but only 14.29% specificity when evaluated on all 692 records.</li>
+          <li>The admission model had an AUC of about 0.642 on the full dataset, indicating limited discrimination. At the reported 0.8 threshold, the classifier had 86.13% accuracy, 94.21% sensitivity, and 14.29% specificity when evaluated on all 692 records—not an independent test set.</li>
         </ul>
+        <h2>What the classification errors mean</h2>
+        <p>The classifier identified many admitted applicants but missed most waitlisted cases: 60 waitlisted applicants were predicted to be admitted. That distinction matters because a high overall accuracy can conceal poor performance on a smaller group. The team concluded that the model was not dependable enough to support an applicant's decision about other opportunities.</p>
         <h2>Limitations</h2>
-        <p>The data is imbalanced, and important context such as essays, interviews, and recommendations is absent. Accuracy alone hides the high false-positive rate; this model should not be used to predict an individual’s admissions decision.</p>
+        <p>The data is imbalanced, some categorical groups are small, and important context such as essays, interviews, and recommendations is absent. The GMAT model's residual diagnostics also suggested non-normal errors, limiting inference. These results are associations in the dataset, not a basis for predicting an individual’s admissions decision.</p>
         <h2>Project materials</h2>
         <p>Scroll through the presentation below.</p>
         <div class="slide-viewer" role="region" aria-label="STAT 207 presentation slides" tabindex="0" data-slides="stat-207" data-count="4"></div>

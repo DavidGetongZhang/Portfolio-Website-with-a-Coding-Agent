@@ -17,13 +17,18 @@
         <p class="eyebrow">ON CAMPUS · ACCY 593</p>
         <h1>College-Town <span>Home Sales</span></h1>
         <p>I built an interactive website to help prospective homebuyers compare housing prices and explore trade-offs between budget and distance to campus.</p>
+        <h2>The question</h2>
+        <p>For someone considering a move to a college town, an affordable sale price is only part of the decision. How quickly do homes sell, how do property taxes compare, and how close to campus might a budget reach?</p>
         <h2>Data and approach</h2>
-        <p>The project uses 35,442 completed home sales across 18 cities and towns near 11 university campuses. I organized the analysis around ten questions and built charts, sortable tables, and filters to help visitors explore the answers.</p>
+        <p>The project uses 35,442 completed home sales across 18 cities and towns near 11 university campuses. I organized the analysis around ten questions and built charts, sortable tables, and filters to help visitors explore the answers. Each listing is a sale, and the site's comparisons distinguish a city and state from a broader university campus area.</p>
         <ul>
           <li>Compare city sale prices, including medians, means, and the effect of unusually high or low prices.</li>
           <li>Explore price changes, days on market, and annual property tax relative to sale price by campus area.</li>
           <li>Filter sales by bedrooms, budget, distance, and home features; explore monthly sales and compare two cities.</li>
         </ul>
+        <p>For the standard price comparisons, sales are limited to $10,000–$5,000,000 inclusive. The mean-versus-median question uses all prices, while the ranking comparison shows both scopes side by side. Distance to campus is measured in straight-line miles, not travel distance.</p>
+        <h2>Price levels</h2>
+        <p>In the project's standard price range, Davis, California has the highest median sale price at $889,000, while Urbana, Illinois has the lowest at $229,900. These are historical sales in the dataset—not current listings or a prediction of what any particular home will cost.</p>
         <h2>A finding: the effect of price filters</h2>
         <p>In Athens, Georgia, all 2,814 sales produce a mean price of about $491,377. Restricting the analysis to prices from $10,000 through $5,000,000 excludes nine sales and changes the mean to about $455,639. The median remains $370,000, while Athens moves from ninth to eleventh among cities ranked by mean price. This comparison shows why reporting the analysis scope matters: a few extreme values can affect the mean more than the median.</p>
         <figure class="housing-figure">
@@ -61,6 +66,8 @@
           </a>
           <figcaption>Figure 2. City means and ranks before and after the $10,000–$5,000,000 price filter. Select the table to view it full size.</figcaption>
         </figure>
+        <h2>How to use the site</h2>
+        <p>A buyer can start with the city-level medians, compare two locations, then select an exact bedroom count or a price range to see how prices and days on market change. The campus-distance question combines a maximum budget, minimum bedrooms, a distance range, and optional property features; its result reports the number of matching sales as well as the median distance. Small or empty filtered groups should be interpreted cautiously.</p>
         <h2>Data quality and limitations</h2>
         <p>The $10,000–$5,000,000 range is an analysis choice, not proof that excluded prices are errors; some questions intentionally use all prices. Days on market is the time between listing and contract, and excludes sales missing either date. Repeated addresses are retained as separate sales because they can represent different units. Property-type labels are not used because they can be unreliable, and missing home features are treated as unknown.</p>
         <h2>Sources and tools</h2>

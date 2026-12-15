@@ -20,16 +20,21 @@
         <p>Yiheng Gu, Jaiden Le, and I investigated employee attrition for a Fall 2026 final project in BADM 590, also known as BADM 373. We focused on how managers and HR teams might address scheduling strain and retention.</p>
         <h2>My Role</h2>
         <p>I created the <strong>PCA visualization</strong>, conducted <strong>hypothesis testing on the relationship between attrition and overtime</strong>, and built a <strong>logistic model to predict attrition</strong>.</p>
+        <h2>The business question</h2>
+        <p>When employees leave, managers must cover open shifts while trying to understand what might improve retention. Our team examined which workplace measures were associated with departure and how to use model predictions without denying support to people the model misses.</p>
         <h2>Approach</h2>
-        <p>Our analysis used a synthetic dataset of 1,500 employees and excluded protected demographic attributes from modeling. We combined descriptive statistics, confidence intervals, principal component analysis, and logistic regression implemented using gradient descent.</p>
+        <p>Our analysis used a synthetic dataset of 1,500 employees and excluded protected demographic attributes from modeling. We combined descriptive statistics, confidence intervals, principal component analysis, and logistic regression implemented using gradient descent. PCA summarized correlated measures into interpretable dimensions; the overtime analysis compared categorical groups using a chi-square test of independence.</p>
         <h2>What the data showed</h2>
         <ul>
           <li>497 of 1,500 employees left: 33.1%, with a reported 95% confidence interval of 30.8%–35.5%.</li>
           <li>Attrition was 53.2% among employees working overtime, compared with 23.4% among those who did not.</li>
           <li>On the test set, the model identified 80 of 124 leavers, missed 44, and flagged 34 employees who stayed.</li>
         </ul>
+        <h2>From association to action</h2>
+        <p>In the synthetic data, 260 of 489 employees with overtime left, compared with 237 of 1,011 without overtime. The chi-square test found an association between overtime and attrition, but it does not establish that overtime caused departures; staffing or management conditions could affect both.</p>
+        <p>The held-out model had an AUC of 0.870. Its 44 missed leavers and 34 false alarms show why the score is better suited to informing optional check-ins than deciding who receives help. Among overtime workers reporting job satisfaction of 2 or lower, 70.1% left, suggesting a useful topic for further inquiry rather than a diagnosis of any individual.</p>
         <h2>Recommendations and limits</h2>
-        <p>We suggested reviewing schedules, listening to employees, and piloting earlier scheduling with a comparison team. The dataset is synthetic and the observed overtime gap is an association, not proof of cause. Predictions should support outreach, not restrict access to help.</p>
+        <p>We suggested publishing schedules earlier, discussing workload with employees, and piloting a scheduling change for one quarter against a comparable team. Track overtime, coverage, and departures during the pilot, then review the results and employee feedback before expanding. Because the dataset is synthetic, these recommendations illustrate a decision process rather than evidence about a real employer.</p>
         <h2>Project materials</h2>
         <p>Scroll through the presentation below.</p>
         <div class="slide-viewer" role="region" aria-label="BADM 590 presentation slides" tabindex="0" data-slides="badm-590" data-count="12"></div>

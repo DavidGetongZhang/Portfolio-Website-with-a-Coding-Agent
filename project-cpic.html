@@ -18,13 +18,17 @@
         <p class="eyebrow">OFF CAMPUS · CPIC</p>
         <h1>Customer Intent <span>Extraction</span></h1>
         <p>During my internship at China Pacific Insurance Company, the project analyzed customer-service conversations to identify customer needs and inform mini-program development.</p>
+        <h2>The business question</h2>
+        <p>Customers often describe a request across several short WeChat messages. The project aimed to turn those conversations into actionable descriptions of what customers wanted, so developers could compare common requests with existing or planned mini-program features.</p>
         <h2>From keywords to conversational context</h2>
-        <p>Initial keyword and part-of-speech approaches often produced ambiguous results from short messages. The team then grouped 20,422 raw Guangdong chat records into 3,668 multi-turn conversations and used an LLM to extract and consolidate intents. A valid intent required an action, an entity, and a non-empty attribute.</p>
+        <p>Initial keyword extraction surfaced isolated words and greetings without enough context to identify a request. A second approach standardized messages and used part-of-speech tagging to combine verbs, nouns, and modifiers, but incomplete or colloquial messages remained difficult to parse.</p>
+        <p>The team then grouped 20,422 raw Guangdong chat records into 3,668 multi-turn conversations and used a large language model to extract and consolidate intents. A valid intent required an action, an entity, and a non-empty attribute. Consolidation helped merge different phrasings of similar requests, although some manual merging was still needed.</p>
         <h2>Evaluation and findings</h2>
-        <p>The conversations were split into 2,934 training and 734 test dialogues. With manual review, the intent-validity classifier reached 96.6% training and 97% test accuracy. Prompt refinements improved intent extraction to 85% on both sets.</p>
+        <p>The conversations were split into 2,934 training and 734 test dialogues. The work separated two tasks: deciding whether an intent was valid and extracting the intent itself. With manual review, the intent-validity classifier reached 96.6% training and 97% test accuracy. The reported intent-extraction result improved from 77% training and 85% test to 85% on both sets after prompt refinements.</p>
+        <p>Those refinements expanded the vocabulary, discouraged duplicate words, distinguished status notifications from requests, and clarified how modifiers should be used. The two reported scores describe different tasks and evaluation rules; they should not be treated as interchangeable.</p>
         <p>Frequent needs included questions about payments, policy status, claims, invoices, and services. The team compared these requests with existing or planned mini-program features and identified opportunities for future work.</p>
         <h2>Takeaway</h2>
-        <p>Combining context, clear evaluation criteria, prompt rules, and manual review helped address ambiguous language. Remaining challenges include consolidating similar intents and moving toward real-time processing.</p>
+        <p>Combining context, clear evaluation criteria, prompt rules, and manual review helped address ambiguous language. Remaining challenges include consolidating similar intents and moving from static conversation analysis toward real-time processing. The results describe this reviewed dataset and do not establish performance across all customer conversations.</p>
         <h2>Project materials</h2>
         <p>Scroll through the original Chinese-language presentation below.</p>
         <div class="slide-viewer" role="region" aria-label="CPIC presentation slides in Chinese" tabindex="0" data-slides="cpic" data-count="39"></div>

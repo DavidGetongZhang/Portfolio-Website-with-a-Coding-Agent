@@ -4,7 +4,7 @@
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="College-town home sales project.">
     <title>ACCY 593 | Getong (David) Zhang</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=projects">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=housing-graphics">
   </head>
   <body>
     <header class="site-header">
@@ -16,12 +16,55 @@
         <a class="project-back" href="projects.html">← All projects</a>
         <p class="eyebrow">ON CAMPUS · ACCY 593</p>
         <h1>College-Town <span>Home Sales</span></h1>
-        <p>A website for prospective homebuyers exploring affordability and proximity to universities across 18 college-town cities.</p>
-        <h2>The work</h2>
-        <p>I built an interactive site to explore 35,442 completed sales. Its questions compare median and mean prices, changes from 2024 to 2025, days on market, property taxes, and sales near campuses. Visitors can filter by conditions such as budget and bedroom count.</p>
-        <h2>Data and limitations</h2>
-        <p>Standard price analyses include sales from $10,000 to $5,000,000; some questions use all rows. Missing dates are excluded from days-on-market calculations, repeated addresses are retained because they may represent different units, and unreliable property-type labels are not used. These choices affect interpretation.</p>
-        <p>The dataset is <cite>College-town home sales dataset, version 1.0</cite> (2026), University of Illinois–Deloitte Foundation Center for Business Emerging Technologies, collected March 2026. GitHub Copilot Pro was used in building the project.</p>
+        <p>I built an interactive website to help prospective homebuyers compare housing prices and explore trade-offs between budget and distance to campus.</p>
+        <h2>Data and approach</h2>
+        <p>The project uses 35,442 completed home sales across 18 cities and towns near 11 university campuses. I organized the analysis around ten questions and built charts, sortable tables, and filters to help visitors explore the answers.</p>
+        <ul>
+          <li>Compare city sale prices, including medians, means, and the effect of unusually high or low prices.</li>
+          <li>Explore price changes, days on market, and annual property tax relative to sale price by campus area.</li>
+          <li>Filter sales by bedrooms, budget, distance, and home features; explore monthly sales and compare two cities.</li>
+        </ul>
+        <h2>A finding: the effect of price filters</h2>
+        <p>In Athens, Georgia, all 2,814 sales produce a mean price of about $491,377. Restricting the analysis to prices from $10,000 through $5,000,000 excludes nine sales and changes the mean to about $455,639. The median remains $370,000, while Athens moves from ninth to eleventh among cities ranked by mean price. This comparison shows why reporting the analysis scope matters: a few extreme values can affect the mean more than the median.</p>
+        <figure class="housing-figure">
+          <h3>Mean–Median Gap by City</h3>
+          <p>Gap = (mean − median) ÷ median, using every sale. Slice sizes represent each city’s share of the sum of city gaps, not its share of sales.</p>
+          <div class="housing-chart">
+            <img src="assets/housing/mean-median-gap.svg" alt="Pie chart showing each city's share of the sum of mean–median gaps; values are listed alongside.">
+            <ul class="housing-legend" aria-label="Mean–median gap by city">
+              <li><span style="--swatch:#e87c26">Athens, GA</span><strong>32.8%</strong></li>
+              <li><span style="--swatch:#b84988">Charlottesville, VA</span><strong>29.3%</strong></li>
+              <li><span style="--swatch:#68bf45">Middleton, WI</span><strong>16.1%</strong></li>
+              <li><span style="--swatch:#5048bd">Champaign, IL</span><strong>15.5%</strong></li>
+              <li><span style="--swatch:#bf7550">Gainesville, FL</span><strong>15.2%</strong></li>
+              <li><span style="--swatch:#50bd97">Ann Arbor, MI</span><strong>15.1%</strong></li>
+              <li><span style="--swatch:#b04ac0">Iowa City, IA</span><strong>14.0%</strong></li>
+              <li><span style="--swatch:#a4bd42">Chapel Hill, NC</span><strong>13.9%</strong></li>
+              <li><span style="--swatch:#4b88c4">Madison, WI</span><strong>13.3%</strong></li>
+              <li><span style="--swatch:#b74e65">Newberry, FL</span><strong>13.0%</strong></li>
+              <li><span style="--swatch:#4bbd58">State College, PA</span><strong>10.1%</strong></li>
+              <li><span style="--swatch:#784bb8">Davis, CA</span><strong>9.9%</strong></li>
+              <li><span style="--swatch:#bd9847">West Lafayette, IN</span><strong>9.7%</strong></li>
+              <li><span style="--swatch:#4ebcb4">Pittsboro, NC</span><strong>8.8%</strong></li>
+              <li><span style="--swatch:#b84ba0">Lafayette, IN</span><strong>8.8%</strong></li>
+              <li><span style="--swatch:#81bf4a">Urbana, IL</span><strong>7.2%</strong></li>
+              <li><span style="--swatch:#505fbd">Savoy, IL</span><strong>4.3%</strong></li>
+              <li><span style="--swatch:#bb5a4b">Carrboro, NC</span><strong>1.9%</strong></li>
+            </ul>
+          </div>
+          <figcaption>Figure 1. Mean–median gaps by city, recreated from the project dataset.</figcaption>
+        </figure>
+        <figure class="housing-figure">
+          <h3>Mean Sale Price and Rank by City</h3>
+          <a href="assets/housing/price-rank-comparison.png" aria-label="Open full-size mean sale price and rank table">
+            <img class="housing-table-image" src="assets/housing/price-rank-comparison.png" alt="Table comparing mean sale prices and ranks for all sales and sales in the valid-price range. Athens moves from rank 9 to 11; Madison and State College each move up one place.">
+          </a>
+          <figcaption>Figure 2. City means and ranks before and after the $10,000–$5,000,000 price filter. Select the table to view it full size.</figcaption>
+        </figure>
+        <h2>Data quality and limitations</h2>
+        <p>The $10,000–$5,000,000 range is an analysis choice, not proof that excluded prices are errors; some questions intentionally use all prices. Days on market is the time between listing and contract, and excludes sales missing either date. Repeated addresses are retained as separate sales because they can represent different units. Property-type labels are not used because they can be unreliable, and missing home features are treated as unknown.</p>
+        <h2>Sources and tools</h2>
+        <p>Source: <cite>College-town home sales dataset, version 1.0</cite> (2026), University of Illinois–Deloitte Foundation Center for Business Emerging Technologies; data collected March 2026. I used GitHub Copilot Pro while building the site.</p>
         <h2>Explore the project</h2>
         <p><a href="https://davidgetongzhang.github.io/UIUC_housing/">Open the interactive home sales site ↗</a></p>
         <p><a href="https://github.com/DavidGetongZhang/UIUC_housing">Project repository and source ↗</a></p>

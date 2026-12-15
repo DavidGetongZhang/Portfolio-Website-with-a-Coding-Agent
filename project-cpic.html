@@ -4,7 +4,7 @@
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="CPIC customer intent extraction project.">
     <title>CPIC | Getong (David) Zhang</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=slides-background">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=football-blog">
     <script src="slides.js" defer></script>
   </head>
   <body>
@@ -23,6 +23,29 @@
         <h2>From keywords to conversational context</h2>
         <p>Initial keyword extraction surfaced isolated words and greetings without enough context to identify a request. A second approach standardized messages and used part-of-speech tagging to combine verbs, nouns, and modifiers, but incomplete or colloquial messages remained difficult to parse.</p>
         <p>The team then grouped 20,422 raw Guangdong chat records into 3,668 multi-turn conversations and used a large language model to extract and consolidate intents. A valid intent required an action, an entity, and a non-empty attribute. Consolidation helped merge different phrasings of similar requests, although some manual merging was still needed.</p>
+        <h2>Evolution of the extraction process</h2>
+        <ol class="evolution-timeline">
+          <li>
+            <h3>High-frequency words &amp; keywords</h3>
+            <p><strong>Approach:</strong> Extract frequent words and keywords from individual messages.</p>
+            <p><strong>Shortcoming:</strong> Short messages and generic words produced noisy, ambiguous results without a clear action and object.</p>
+          </li>
+          <li>
+            <h3>Message standardization &amp; part-of-speech fusion</h3>
+            <p><strong>Approach:</strong> Standardize wording and use jieba part-of-speech tagging to combine verbs, nouns, and modifiers.</p>
+            <p><strong>Shortcoming:</strong> Incomplete or colloquial messages and modifier parsing remained difficult; the synonym dictionary required maintenance and multi-turn processing was slower.</p>
+          </li>
+          <li>
+            <h3>LLM extraction &amp; intent consolidation</h3>
+            <p><strong>Approach:</strong> Group messages into conversations, extract intents with an LLM, and merge similar requests.</p>
+            <p><strong>Shortcoming:</strong> Similar intents could remain too granular or divergent, requiring some manual merging.</p>
+          </li>
+          <li>
+            <h3>Two models &amp; prompt refinement</h3>
+            <p><strong>Approach:</strong> Separate validity classification from intent extraction and refine prompts using manually reviewed results.</p>
+            <p><strong>Remaining limitations:</strong> Evaluation relied on manual review, and intent consolidation and real-time processing remained areas for improvement.</p>
+          </li>
+        </ol>
         <h2>Evaluation and findings</h2>
         <p>The conversations were split into 2,934 training and 734 test dialogues. The work separated two tasks: deciding whether an intent was valid and extracting the intent itself. With manual review, the intent-validity classifier reached 96.6% training and 97% test accuracy. The reported intent-extraction result improved from 77% training and 85% test to 85% on both sets after prompt refinements.</p>
         <p>Those refinements expanded the vocabulary, discouraged duplicate words, distinguished status notifications from requests, and clarified how modifiers should be used. The two reported scores describe different tasks and evaluation rules; they should not be treated as interchangeable.</p>

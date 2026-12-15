@@ -17,11 +17,14 @@
         <p class="eyebrow">ON CAMPUS · CS 307</p>
         <h1>Classifying Cancer Types <span>With Gene Expression</span></h1>
         <p>This Spring 2026 final project compares classifiers for five cancer types using gene expression data from The Cancer Genome Atlas Pan-Cancer Analysis Project.</p>
+        <h2>The question</h2>
+        <p>Can a model distinguish cancer types from gene expression measurements? The exercise compares approaches on the same held-out samples, with particular attention to the challenge of many more features than training observations.</p>
         <h2>Approach</h2>
-        <p>The dataset contains 801 observations and 4,000 predictors: 640 samples for training and 161 for testing. I compared a tuned random forest with regularized linear and quadratic discriminant analysis (LDA and QDA).</p>
+        <p>The dataset contains 801 observations and 4,000 predictors: 640 samples for training and 161 for testing. The five classes are breast invasive carcinoma (BRCA), colon adenocarcinoma (COAD), kidney renal clear cell carcinoma (KIRC), lung adenocarcinoma (LUAD), and prostate adenocarcinoma (PRAD). I compared a tuned random forest with regularized linear and quadratic discriminant analysis (LDA and QDA).</p>
+        <p>The report used classification accuracy as the main comparison and did not pursue unreduced k-nearest neighbors because of the computational cost of distance calculations across 4,000 features. It also avoided assuming that gene-expression predictors were independent, as naive Bayes would.</p>
         <h2>Results</h2>
         <figure class="cs307-figure">
-          <img src="assets/projects/cs-307-confusion-matrix.png" alt="LDA test confusion matrix: correct predictions were 54 BRCA, 12 COAD, 33 KIRC, 27 LUAD, and 29 PRAD samples. Five LUAD samples were misclassified, for 155 correct of 161 total.">
+          <img src="assets/projects/cs-307-confusion-matrix.png" alt="LDA test confusion matrix: correct predictions were 54 BRCA, 12 COAD, 33 KIRC, 27 LUAD, and 29 PRAD samples. One BRCA and five LUAD samples were misclassified, for 155 correct of 161 total.">
           <figcaption>LDA confusion matrix from the original project report. Correct classifications appear on the diagonal.</figcaption>
         </figure>
         <ul>
@@ -30,7 +33,8 @@
           <li>LDA: approximately 96.3% test accuracy, or 155 of 161 test samples correctly classified.</li>
         </ul>
         <h2>Interpretation</h2>
-        <p>The simpler LDA decision boundaries generalized best in this experiment. The dataset has more predictors than training observations and an uneven distribution of cancer types, so additional data and evaluation are needed; this coursework is not a clinical diagnostic tool.</p>
+        <p>LDA correctly classified 155 of 161 test samples. The confusion matrix also shows where errors occurred: one BRCA sample was predicted as COAD, and five LUAD samples were predicted as COAD or PRAD. All KIRC and PRAD test samples were classified correctly in this split.</p>
+        <p>The simpler LDA decision boundaries generalized best in this experiment. The dataset has more predictors than training observations and an uneven distribution of cancer types, so additional data and independent evaluation are needed; this coursework is not a clinical diagnostic tool.</p>
         <h2>Full report and data source</h2>
         <p><a href="school%20projects/CS%20307/final-project.html">Read the full project report ↗</a>. The dataset is from the TCGA Pan-Cancer Analysis Project via Synapse and the UCI Machine Learning Repository.</p>
       </div>

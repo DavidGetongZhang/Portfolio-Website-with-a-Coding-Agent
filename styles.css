@@ -562,6 +562,26 @@ h1 span {
   padding-left: 24px;
 }
 
+.cs307-figure {
+  margin: 20px 0 28px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.cs307-figure img {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  margin-inline: auto;
+}
+
+.cs307-figure figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .project-content .project-back {
   display: inline-block;
   margin-bottom: 30px;

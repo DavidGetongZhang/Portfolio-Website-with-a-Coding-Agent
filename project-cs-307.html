@@ -4,7 +4,7 @@
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="CS 307 gene expression classification project.">
     <title>CS 307 | Getong (David) Zhang</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=projects">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css?v=projects-qa">
   </head>
   <body>
     <header class="site-header">
@@ -20,6 +20,10 @@
         <h2>Approach</h2>
         <p>The dataset contains 801 observations and 4,000 predictors: 640 samples for training and 161 for testing. I compared a tuned random forest with regularized linear and quadratic discriminant analysis (LDA and QDA).</p>
         <h2>Results</h2>
+        <figure class="cs307-figure">
+          <img src="assets/projects/cs-307-confusion-matrix.png" alt="LDA test confusion matrix: correct predictions were 54 BRCA, 12 COAD, 33 KIRC, 27 LUAD, and 29 PRAD samples. Five LUAD samples were misclassified, for 155 correct of 161 total.">
+          <figcaption>LDA confusion matrix from the original project report. Correct classifications appear on the diagonal.</figcaption>
+        </figure>
         <ul>
           <li>Random forest: approximately 33.5% test accuracy.</li>
           <li>QDA: approximately 37.9% test accuracy.</li>
@@ -27,9 +31,8 @@
         </ul>
         <h2>Interpretation</h2>
         <p>The simpler LDA decision boundaries generalized best in this experiment. The dataset has more predictors than training observations and an uneven distribution of cancer types, so additional data and evaluation are needed; this coursework is not a clinical diagnostic tool.</p>
-        <h2>Full report and source</h2>
-        <p><a href="school%20projects/CS%20307/final-project.html">Read the full project report ↗</a></p>
-        <p>The project uses TCGA Pan-Cancer data via Synapse and the UCI Machine Learning Repository.</p>
+        <h2>Full report and data source</h2>
+        <p><a href="school%20projects/CS%20307/final-project.html">Read the full project report ↗</a>. The dataset is from the TCGA Pan-Cancer Analysis Project via Synapse and the UCI Machine Learning Repository.</p>
       </div>
     </main>
     <div class="page-end"><span>GETONG “DAVID” ZHANG</span><span>UIUC · 2026</span></div>

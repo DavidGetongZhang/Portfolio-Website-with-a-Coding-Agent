@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+<title id="title">Mean–median gap by city</title>
+<desc id="desc">Pie slice sizes show each city’s share of the sum of the mean–median gaps, not its share of sales. Values appear in the adjacent legend.</desc>
+<path d="M 200 200 L 200.000 20.000 A 180 180 0 0 1 336.745 82.950 Z" fill="#e87c26" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 336.745 82.950 A 180 180 0 0 1 379.648 211.255 Z" fill="#b84988" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 379.648 211.255 A 180 180 0 0 1 359.181 284.031 Z" fill="#68bf45" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 359.181 284.031 A 180 180 0 0 1 312.701 340.351 Z" fill="#5048bd" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 312.701 340.351 A 180 180 0 0 1 248.977 373.209 Z" fill="#bf7550" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 248.977 373.209 A 180 180 0 0 1 178.354 378.694 Z" fill="#50bd97" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 178.354 378.694 A 180 180 0 0 1 115.659 359.018 Z" fill="#b04ac0" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 115.659 359.018 A 180 180 0 0 1 64.403 318.378 Z" fill="#a4bd42" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 64.403 318.378 A 180 180 0 0 1 31.982 264.576 Z" fill="#4b88c4" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 31.982 264.576 A 180 180 0 0 1 20.060 204.645 Z" fill="#b74e65" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 20.060 204.645 A 180 180 0 0 1 25.172 157.161 Z" fill="#4bbd58" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 25.172 157.161 A 180 180 0 0 1 42.066 113.647 Z" fill="#784bb8" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 42.066 113.647 A 180 180 0 0 1 68.888 76.672 Z" fill="#bd9847" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 68.888 76.672 A 180 180 0 0 1 100.810 49.796 Z" fill="#4ebcb4" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 100.810 49.796 A 180 180 0 0 1 137.770 31.100 Z" fill="#b84ba0" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 137.770 31.100 A 180 180 0 0 1 170.872 22.372 Z" fill="#81bf4a" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 170.872 22.372 A 180 180 0 0 1 191.149 20.218 Z" fill="#505fbd" stroke="#fff" stroke-width="2"/>
+<path d="M 200 200 L 191.149 20.218 A 180 180 0 0 1 200.000 20.000 Z" fill="#bb5a4b" stroke="#fff" stroke-width="2"/>
+</svg>
